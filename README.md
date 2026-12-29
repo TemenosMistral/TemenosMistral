@@ -13,7 +13,7 @@
 
 ### Hobbies
 - 📡Amateur Radio. Licensed Class B operator in China :)
-- 🍳Cooking? Enjoy finding good food and then trying to make it myself.
+- 🎻Classical music. Go to concert hall for fun.
 - ♟️Chess and 🏓table tennis.
 
 Sadly there is not much to display on my homepage :\(
